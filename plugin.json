@@ -1,0 +1,11 @@
+{
+  "name": "TV Focus",
+  "author": "visti",
+  "flags": [],
+  "api_version": 1,
+  "publish": {
+    "tags": ["tv", "cec", "display"],
+    "description": "Pull the LG TV to the Deck's HDMI input on dock or on a long-press of the Steam button. Works over the network because the Deck's dock provides no HDMI-CEC.",
+    "image": "https://opengraph.githubassets.com/1/visti/decky_network_focus_tv"
+  }
+}
